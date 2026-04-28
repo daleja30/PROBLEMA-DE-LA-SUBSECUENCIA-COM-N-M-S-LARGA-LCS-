@@ -1,7 +1,7 @@
 # ============================================================
 # PROBLEMA DE LA SUBSECUENCIA COMÚN MÁS LARGA (LCS)
 # ------------------------------------------------------------
-# Autor: Tu Nombre
+# Autor: 413
 #
 # Descripción:
 # Este programa resuelve el problema clásico de
